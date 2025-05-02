@@ -2,7 +2,7 @@ Welcome to the SimpleBuffSystem wiki!
 
 # How to  run example project .
 
- 1.  Buy plugins "Simple Buff System", and download it  , Add to My Library on Fab
+ 1.  Buy plugins "Table Buff System", and download it  , Add to My Library on Fab
  2. Open Epic Game Launcher, Find Library, Refresh Fab Library, Find "SimpleBuffSystem" Install to Engine
  3. Open Unreal Project, Open Editor -> Plugins, Find "SimpleBuffSystem" and Enable it.
  4.  Open example map, and run
